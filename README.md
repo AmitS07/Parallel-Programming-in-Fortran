@@ -10,7 +10,7 @@ This repository contains practice code for serial and parallel programming in Fo
 └── README.md
 ```
 
-## Overview
+## References
 * Fortran programming(serial) was exercised from-
  📗 **"Computer Programming in Fortran 90 and 95"** by **V. Rajaraman**  
   (PHI Learning, ISBN: 9788120311817, Year: 1999).

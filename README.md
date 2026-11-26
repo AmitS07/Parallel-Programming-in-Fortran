@@ -12,11 +12,12 @@ This repository contains practice code for serial and parallel programming in Fo
 
 ## Overview
 * Fortran programming(serial) was exercised from-
-* 
+  
  📗 **"Computer Programming in Fortran 90 and 95"** by **V. Rajaraman**  
   (PHI Learning, ISBN: 9788120311817, Year: 1999).
+  
 * Parallel programming was exercised from-
-* 
+  
   📗 **"An Introduction to Parallel Programming "** by **Peter S. Pacheco** and **Matthew Malensek**
   (Morgan Kaufmann Publishers, ISBN: 9780128046050, Year: 2022)  
   

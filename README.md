@@ -1,6 +1,6 @@
 # Parallel Programming in Fortran
 
-This repository contains practice code for serial and parallel programming in Fortran. The parallel programming codes can be practiced with ' distributed memory' and ' shared memory' types of systems with MPI and OpenMP.
+This repository contains practice code for serial and parallel programming in Fortran. The parallel programming code can be practiced with ' distributed memory' and ' shared memory' types of systems with MPI and OpenMP, respectively.
 
 ## Repository Structure
 ```text
